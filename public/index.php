@@ -1,5 +1,5 @@
 <?php
-// public/index.php — Entry point
+
 require_once __DIR__ . '/../includes/auth.php';
 
 if (isLoggedIn()) {
